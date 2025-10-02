@@ -1,0 +1,21 @@
+imię,drugie imię,Nazwisko,stanowisko,zmiana,wypracowane godziny,nr.telefonu
+Anna,Maria,Kowalska,Administrator,poranna,160,501234567
+Piotr,Jan,Nowak,Magazynier,popołudniowa,155,502345678
+Katarzyna,Elżbieta,Wiśniewska,Programista,nocna,170,503456789
+Michał,Tomasz,Wójcik,Księgowy,poranna,150,504567890
+Joanna,Aleksandra,Kowalczyk,Recepcjonista,popołudniowa,162,505678901
+Tomasz,Marek,Zieliński,Operator,nocna,144,506789012
+Agnieszka,Barbara,Szymańska,Deweloper,poranna,175,507890123
+Krzysztof,Paweł,Woźniak,Analityk,popołudniowa,168,508901234
+Magdalena,Monika,Kowal,Handlowiec,poranna,158,509012345
+Andrzej,Grzegorz,Jankowski,Asystent,nocna,152,510123456
+Monika,Agata,Wołowska,Technik,popołudniowa,160,511234567
+Łukasz,Szymon,Kamiński,Kierownik,poranna,180,512345678
+Paulina,Justyna,Lewandowska,Magazynier,nocna,140,513456789
+Damian,Kamil,Dąbrowski,Programista,popołudniowa,172,514567890
+Patrycja,Sylwia,Kozłowska,Księgowy,poranna,165,515678901
+Bartek,Adrian,Wojciechowski,Recepcjonista,popołudniowa,159,516789012
+Julia,Natalia,Kwiatkowska,Operator,nocna,147,517890123
+Marcin,Robert,Mazur,Deweloper,poranna,178,518901234
+Ewa,Zofia,Krawczyk,Analityk,popołudniowa,166,519012345
+Szymon,Dawid,Piotrowski,Handlowiec,poranna,154,520123456
